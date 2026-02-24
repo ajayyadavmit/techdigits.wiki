@@ -1,22 +1,22 @@
-Author
+Author <br>
 [How are submissions reviewed?](https://github.com/acm-toce/documentation/wiki/How-are-submissions-reviewed%3F)
 [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 
-Reviewers
+Reviewers <br>
 [Reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines)
 [Reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria)
 [Book review criteria](https://github.com/acm-toce/documentation/wiki/Book-review-criteria)
 [Dataset review criteria](https://github.com/acm-toce/documentation/wiki/Dataset-review-criteria)
 [Dataset statement schema](https://github.com/acm-toce/documentation/wiki/Data-statement-schema)
 
-Associate Editors
+Associate Editors <br>
 
 [Become an Associate Editor](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
 [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines)
 [Editorial Board composition](https://github.com/acm-toce/documentation/wiki/Editorial-Board-composition)
 
-About the journal
+About the journal <br>
 
 [Editor-in-Chief tasks](https://github.com/acm-toce/documentation/wiki/What-does-the-EiC-do%3F)
 [Distinguished Paper Award guidelines](https://github.com/acm-toce/documentation/wiki/Distinguished-Paper-Award)
