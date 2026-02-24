@@ -1,7 +1,14 @@
 Python Code outline
+~~~python
+# Run the function
+if __name__ == "__main__":
+    create_student_database()
+~~~
+
 
 ```python
 print("Hello, World!")
+```
 
 
 ```html
@@ -12,7 +19,7 @@ print("Hello, World!")
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
-
+```
 
 ```python 
 def create_student_database():
@@ -65,6 +72,6 @@ def create_student_database():
     # Close connection
     conn.close()
     print("\n✅ Database connection closed.")
-
+```
 
 * These are the codes. You can copy and paste in the Code Editors. 
