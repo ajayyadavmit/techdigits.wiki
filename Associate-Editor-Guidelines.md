@@ -22,3 +22,16 @@ A common question that AE's have is why they were assigned something (especially
 Going through each submission needing assignment, in order of submission, the EiC scans the sorted AE list for the first available AE with suitable expertise and without apparent conflicts of interest.
 * After all submissions are tentatively assigned, the EiC sends assignments, with rationale for the assignment.
 This whole process takes about 2 hours, for the roughly 12-20 submissions we receive each month, about 5-7 minutes per submission.
+
+What is the Associate Editor's process?
+This is the core job of an AE and builds upon an understanding of the journal's reviewing standards. It generally involves the following steps:
+
+1. Note the submission category
+2. Read the paper
+3. Decide whether to review
+4. Invite reviewers
+Remind reviewers
+Review reviews
+Make a recommendation
+Handle revisions
+* Steps 1-7 above should ideally take no more than 90 days.
