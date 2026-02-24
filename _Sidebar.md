@@ -1,9 +1,9 @@
-Author <br>
+Author <br><br>
 [How are submissions reviewed?](https://github.com/acm-toce/documentation/wiki/How-are-submissions-reviewed%3F)
 [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
-
-Reviewers <br>
+<br>
+Reviewers <br><br>
 [Reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines)
 [Reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria)
 [Book review criteria](https://github.com/acm-toce/documentation/wiki/Book-review-criteria)
