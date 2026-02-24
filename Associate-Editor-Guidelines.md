@@ -35,3 +35,27 @@ Review reviews
 Make a recommendation
 Handle revisions
 * Steps 1-7 above should ideally take no more than 90 days.
+
+
+![bird](https://github.com/user-attachments/assets/00be7ad0-e048-4475-b9b7-80979c7bef12)
+
+## Step 1. Note the submission category
+While most of our papers are research papers, some are book reviews, and we may have more categories in the future. We follow roughly the same process below, with minor deviations that we note below.
+
+
+
+![flower1](https://github.com/user-attachments/assets/17ddf4fc-a3e2-4a85-9654-606732351587)
+
+
+##  Step 2. Read the paper
+When you first receive an assignment from the EiC, log in to Manuscript Central:
+
+<img width="382" height="254" alt="peacock" src="https://github.com/user-attachments/assets/cb69f30a-cac3-4451-b6aa-5aecf39cbbe6" />
+## The Manuscript Central login page
+Click the Associate Editor Center link:
+
+A screenshot of the Manuscript Central Manage menu.
+Look for the "Awaiting Referee Selection" link in the Associate Editor list:
+
+
+
