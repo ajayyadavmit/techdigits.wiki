@@ -5,20 +5,20 @@ Contributing to new and revised journal policy
 Helping attract submissions and disseminate published work
 Most of the role's effort goes to #1. However, #2 and #3, while small amounts of time, can be quite important to the broader mission of the journal. Below we discuss how to do each well.
 
-What are the journal's reviewing standards?
+# What are the journal's reviewing standards?
 All academic communities have evolving standards about rigor. The best way to understand the standards we try to uphold for ACM TOCE is to read two things:
 
-The [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Read these to understand how we communicate our expectations to authors. These evolve over time as the board discusses and debates new standards.
-The [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). Read these to understand how reviewers are guided to work with you and conduct their review.
-The [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Read these to understand the judgments we expect you and reviewers to make about research submissions. These are mirrored in the author guidelines.
+* The [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Read these to understand how we communicate our expectations to authors. These evolve over time as the board discusses and debates new standards.
+* The [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). Read these to understand how reviewers are guided to work with you and conduct their review.
+* The [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Read these to understand the judgments we expect you and reviewers to make about research submissions. These are mirrored in the author guidelines.
 When you first join as an AE, read this carefully. But they will change, so also be sure to participate in discussions about changes, and refer back for the latest guidance.
 
-Why was I assigned as Associate Editor for this paper?
+# Why was I assigned as Associate Editor for this paper?
 A common question that AE's have is why they were assigned something (especially if they're feeling like they're being assigned too much!). Of course, trying to balance AE availability, expertise, and editing commitments with submission volume is far from a science. This is how the EiC tries to balance these things for each monthly submission cycle:
 
-First, the EiC desk rejects all papers out of scope, so we have a clean list of papers needing AE assignments
-Next, the EiC identifies all AEs who have 2 or fewer active assignments. (Assignments can go on for months, depending on how long it is taking to get reviews, but we aspire to ensure you aren't managing more than 3 at any given time).
-The EiC sorts this list first by the total number of submissions each AE has managed over the past 12 months, removing any AEs that have managed more than 12 from consideration. Within each group of number of submissions in the past 12 months, the EiC sorts from fewest active submissions to most.
+* First, the EiC desk rejects all papers out of scope, so we have a clean list of papers needing AE assignments
+* Next, the EiC identifies all AEs who have 2 or fewer active assignments. (Assignments can go on for months, depending on how long it is taking to get reviews, but we aspire to ensure you aren't managing more than 3 at any given time).
+* The EiC sorts this list first by the total number of submissions each AE has managed over the past 12 months, removing any AEs that have managed more than 12 from consideration. Within each group of number of submissions in the past 12 months, the EiC sorts from fewest active submissions to most.
 Going through each submission needing assignment, in order of submission, the EiC scans the sorted AE list for the first available AE with suitable expertise and without apparent conflicts of interest.
-After all submissions are tentatively assigned, the EiC sends assignments, with rationale for the assignment.
+* After all submissions are tentatively assigned, the EiC sends assignments, with rationale for the assignment.
 This whole process takes about 2 hours, for the roughly 12-20 submissions we receive each month, about 5-7 minutes per submission.
