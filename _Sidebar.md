@@ -1,14 +1,14 @@
 Author <br><br>
-[How are submissions reviewed?](https://github.com/acm-toce/documentation/wiki/How-are-submissions-reviewed%3F)
+[How are submissions reviewed?](https://github.com/acm-toce/documentation/wiki/How-are-submissions-reviewed%3F) <br>
 [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 <br>
 Reviewers <br> <br>
-[Reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines)
-[Reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria)
-[Book review criteria](https://github.com/acm-toce/documentation/wiki/Book-review-criteria)
-[Dataset review criteria](https://github.com/acm-toce/documentation/wiki/Dataset-review-criteria)
-[Dataset statement schema](https://github.com/acm-toce/documentation/wiki/Data-statement-schema)
+[Reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines) <br>
+[Reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria)<br>
+[Book review criteria](https://github.com/acm-toce/documentation/wiki/Book-review-criteria)<br>
+[Dataset review criteria](https://github.com/acm-toce/documentation/wiki/Dataset-review-criteria)<br>
+[Dataset statement schema](https://github.com/acm-toce/documentation/wiki/Data-statement-schema)<br>
 
 Associate Editors <br>
 
