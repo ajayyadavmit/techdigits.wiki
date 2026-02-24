@@ -3,7 +3,7 @@ Author <br><br>
 [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 <br>
-Reviewers <br><br>
+Reviewers <br> <br>
 [Reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines)
 [Reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria)
 [Book review criteria](https://github.com/acm-toce/documentation/wiki/Book-review-criteria)
@@ -17,7 +17,7 @@ Associate Editors <br>
 [Editorial Board composition](https://github.com/acm-toce/documentation/wiki/Editorial-Board-composition)
 
 About the journal <br>
-
+<br>
 [Editor-in-Chief tasks](https://github.com/acm-toce/documentation/wiki/What-does-the-EiC-do%3F)
 [Distinguished Paper Award guidelines](https://github.com/acm-toce/documentation/wiki/Distinguished-Paper-Award)
 [Editor-in-Chief conflicts of interest policy](https://github.com/acm-toce/documentation/wiki/How-are-Editor%E2%80%90in%E2%80%90Chief-conflicts-of-interest-managed%3F)
